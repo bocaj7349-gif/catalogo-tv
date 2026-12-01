@@ -1,0 +1,40 @@
+{
+  "tv": [
+    {
+      "nombre": "Canal TV Prueba",
+      "logo": "https://via.placeholder.com/300x170?text=TV",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+    }
+  ],
+  "futbol": [
+    {
+      "nombre": "Futbol Prueba",
+      "logo": "https://via.placeholder.com/300x170?text=Futbol",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+    }
+  ],
+  "peliculas": [
+    {
+      "titulo": "Pelicula Prueba",
+      "portada": "https://via.placeholder.com/300x450?text=Pelicula",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+    }
+  ],
+  "series": [
+    {
+      "titulo": "Serie Prueba",
+      "portada": "https://via.placeholder.com/300x450?text=Serie",
+      "temporadas": [
+        {
+          "numero": 1,
+          "episodios": [
+            {
+              "titulo": "Capitulo 1",
+              "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
