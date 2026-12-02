@@ -3,7 +3,7 @@
     {
       "nombre": "Canal TV Prueba",
       "logo": "https://via.placeholder.com/300x170?text=TV",
-      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+      "url":   "https://tv.initium.net.ar:3939/live/tectvmainlive.m3u"
     }
   ],
   "futbol": [
